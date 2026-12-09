@@ -1,0 +1,129 @@
+{
+  "name": "tranca-duotone",
+  "grid": 24,
+  "live": 20,
+  "paint": "fill",
+  "minBar": 1.8,
+  "stroke": {
+    "width": 2.4,
+    "linecap": "round",
+    "linejoin": "round"
+  },
+  "radius": {
+    "outer": 3.2,
+    "inner": 1.2
+  },
+  "prefix": "tr",
+  "tones": {
+    "detail": {
+      "fallbackOpacity": 1,
+      "role": "identifica o ícone; precisa ler sozinho a 16 px"
+    },
+    "body": {
+      "fallbackOpacity": 0.35,
+      "role": "a massa do objeto"
+    }
+  },
+  "palette": {
+    "dark": {
+      "default": {
+        "detail": "#A1A1AA",
+        "body": "#34353E"
+      },
+      "hover": {
+        "detail": "#C9C9D1",
+        "body": "#3F404A"
+      },
+      "active": {
+        "detail": "#B4A5FF",
+        "body": "#4A4180"
+      },
+      "disabled": {
+        "detail": "#6E6E78",
+        "body": "#26272D"
+      }
+    },
+    "light": {
+      "default": {
+        "detail": "#6E6E78",
+        "body": "#D9D8E0"
+      },
+      "hover": {
+        "detail": "#4E4E58",
+        "body": "#C9C8D2"
+      },
+      "active": {
+        "detail": "#6F5CE6",
+        "body": "#DAD3FF"
+      },
+      "disabled": {
+        "detail": "#B8B8C0",
+        "body": "#ECEBF0"
+      }
+    }
+  },
+  "sizes": [
+    14,
+    16,
+    20,
+    24
+  ],
+  "darkMode": "class",
+  "darkSelector": [
+    ".dark",
+    "[data-theme=\"dark\"]"
+  ],
+  "rendering": "geometricPrecision",
+  "primaryCheck": true,
+  "context": {
+    "font": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif",
+    "radius": 8,
+    "brand": "#B4A5FF",
+    "onBrand": "#17151F",
+    "surface": "#FFFFFF",
+    "sidebar": "#F4F3F8",
+    "text": "#17151F",
+    "border": "#E4E2EC",
+    "surfaceDark": "#15161A",
+    "sidebarDark": "#1B1C21",
+    "textDark": "#F2F2F5",
+    "borderDark": "#2A2B31"
+  },
+  "rationale": [
+    {
+      "decision": "duotone, sem contorno",
+      "because": "escolha da pessoa; combina com o Tico e os cartões coloridos",
+      "source": "conversa"
+    },
+    {
+      "decision": "tema escuro é o principal",
+      "because": "o app só tem tema escuro; o claro existe só pro catálogo e pros SVGs soltos",
+      "source": "Sources/Tranca/Views/Theme.swift:4"
+    },
+    {
+      "decision": "traço inativo #A1A1AA",
+      "because": "é a cor dos itens inativos da barra lateral (Theme.secondary); 6,9:1 sobre #1B1C21",
+      "source": "Sources/Tranca/Views/RootView.swift:120"
+    },
+    {
+      "decision": "traço ativo #B4A5FF, corpo #4A4180",
+      "because": "o item ativo usa a marca a 16% de fundo; o corpo é um tom fundo da marca que ainda aparece sobre esse fundo",
+      "source": "Sources/Tranca/Views/Theme.swift:21"
+    },
+    {
+      "decision": "barras de 2,4 com pontas redondas",
+      "because": "a 14 pt (tamanho da barra lateral) 2,4 vira 1,4 px, o peso do SF Symbols regular que o app usa hoje",
+      "source": "Sources/Tranca/Views/RootView.swift:116"
+    },
+    {
+      "decision": "raio externo 3,2",
+      "because": "os itens da barra lateral têm raio 8 em 34 de altura; os cartões, 12",
+      "source": "Sources/Tranca/Views/RootView.swift:123"
+    },
+    {
+      "decision": "corpo a 35% sem CSS",
+      "because": "o fundo escuro pede um corpo mais discreto que os 40% padrão",
+      "source": "Sources/Tranca/Views/Theme.swift:5"
+    }
+  ]
+}

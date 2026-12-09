@@ -1,0 +1,908 @@
+{
+  "BR": {
+    "social": [
+      "instagram.com",
+      "tiktok.com",
+      "facebook.com",
+      "x.com",
+      "kwai.com",
+      "pinterest.com",
+      "threads.com",
+      "reddit.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "globoplay.globo.com",
+      "twitch.tv",
+      "primevideo.com",
+      "disneyplus.com",
+      "max.com",
+      "kick.com"
+    ],
+    "news": [
+      "g1.globo.com",
+      "uol.com.br",
+      "cnnbrasil.com.br",
+      "metropoles.com",
+      "terra.com.br",
+      "estadao.com.br",
+      "folha.uol.com.br",
+      "r7.com",
+      "ge.globo.com"
+    ],
+    "shopping": [
+      "mercadolivre.com.br",
+      "amazon.com.br",
+      "shopee.com.br",
+      "temu.com",
+      "olx.com.br",
+      "magazineluiza.com.br",
+      "aliexpress.com",
+      "shein.com",
+      "casasbahia.com.br"
+    ],
+    "games": [
+      "roblox.com",
+      "poki.com",
+      "steampowered.com",
+      "chess.com",
+      "epicgames.com",
+      "crazygames.com",
+      "steamcommunity.com",
+      "clickjogos.com.br"
+    ]
+  },
+  "PT": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "reddit.com",
+      "x.com",
+      "pinterest.com",
+      "tiktok.com",
+      "threads.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "twitch.tv",
+      "rtp.pt",
+      "netflix.com",
+      "sic.pt",
+      "tviplayer.iol.pt",
+      "disneyplus.com",
+      "primevideo.com",
+      "max.com"
+    ],
+    "news": [
+      "sapo.pt",
+      "iol.pt",
+      "noticiasaominuto.com",
+      "cmjornal.pt",
+      "sicnoticias.pt",
+      "jn.pt",
+      "publico.pt",
+      "expresso.pt",
+      "observador.pt",
+      "abola.pt"
+    ],
+    "shopping": [
+      "amazon.es",
+      "worten.pt",
+      "olx.pt",
+      "temu.com",
+      "aliexpress.com",
+      "fnac.pt",
+      "continente.pt",
+      "shein.com",
+      "kuantokusta.pt"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "poki.com",
+      "chess.com",
+      "epicgames.com",
+      "crazygames.com",
+      "miniclip.com"
+    ]
+  },
+  "US": {
+    "social": [
+      "facebook.com",
+      "reddit.com",
+      "instagram.com",
+      "x.com",
+      "tiktok.com",
+      "pinterest.com",
+      "discord.com",
+      "nextdoor.com",
+      "threads.com",
+      "tumblr.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "twitch.tv",
+      "hulu.com",
+      "max.com",
+      "disneyplus.com",
+      "primevideo.com",
+      "peacocktv.com",
+      "tubitv.com",
+      "kick.com"
+    ],
+    "news": [
+      "news.yahoo.com",
+      "nytimes.com",
+      "cnn.com",
+      "foxnews.com",
+      "msn.com",
+      "washingtonpost.com",
+      "nbcnews.com",
+      "apnews.com",
+      "usatoday.com",
+      "espn.com"
+    ],
+    "shopping": [
+      "amazon.com",
+      "walmart.com",
+      "ebay.com",
+      "temu.com",
+      "etsy.com",
+      "target.com",
+      "homedepot.com",
+      "bestbuy.com",
+      "shein.com",
+      "costco.com"
+    ],
+    "games": [
+      "roblox.com",
+      "chess.com",
+      "steampowered.com",
+      "poki.com",
+      "epicgames.com",
+      "crazygames.com",
+      "coolmathgames.com",
+      "ign.com"
+    ]
+  },
+  "GB": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "reddit.com",
+      "x.com",
+      "tiktok.com",
+      "pinterest.com",
+      "discord.com",
+      "threads.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "twitch.tv",
+      "sky.com",
+      "itv.com",
+      "channel4.com",
+      "disneyplus.com",
+      "primevideo.com",
+      "nowtv.com"
+    ],
+    "news": [
+      "bbc.co.uk",
+      "bbc.com",
+      "dailymail.co.uk",
+      "theguardian.com",
+      "telegraph.co.uk",
+      "independent.co.uk",
+      "thesun.co.uk",
+      "mirror.co.uk",
+      "news.sky.com",
+      "skysports.com"
+    ],
+    "shopping": [
+      "amazon.co.uk",
+      "ebay.co.uk",
+      "argos.co.uk",
+      "vinted.co.uk",
+      "temu.com",
+      "etsy.com",
+      "next.co.uk",
+      "tesco.com",
+      "asos.com",
+      "currys.co.uk"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "chess.com",
+      "poki.com",
+      "epicgames.com",
+      "crazygames.com",
+      "miniclip.com",
+      "ign.com"
+    ]
+  },
+  "IN": {
+    "social": [
+      "instagram.com",
+      "facebook.com",
+      "reddit.com",
+      "x.com",
+      "pinterest.com",
+      "quora.com",
+      "sharechat.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "hotstar.com",
+      "jiohotstar.com",
+      "netflix.com",
+      "primevideo.com",
+      "zee5.com",
+      "sonyliv.com",
+      "mxplayer.in",
+      "twitch.tv"
+    ],
+    "news": [
+      "indiatimes.com",
+      "ndtv.com",
+      "aajtak.in",
+      "lokmat.com",
+      "bhaskar.com",
+      "hindustantimes.com",
+      "news18.com",
+      "indianexpress.com",
+      "thehindu.com",
+      "cricbuzz.com"
+    ],
+    "shopping": [
+      "amazon.in",
+      "flipkart.com",
+      "myntra.com",
+      "meesho.com",
+      "ajio.com",
+      "nykaa.com",
+      "jiomart.com",
+      "snapdeal.com",
+      "croma.com"
+    ],
+    "games": [
+      "chess.com",
+      "poki.com",
+      "crazygames.com",
+      "steampowered.com",
+      "roblox.com",
+      "epicgames.com",
+      "miniclip.com",
+      "lichess.org"
+    ]
+  },
+  "ES": {
+    "social": [
+      "instagram.com",
+      "facebook.com",
+      "x.com",
+      "tiktok.com",
+      "reddit.com",
+      "pinterest.com",
+      "forocoches.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "twitch.tv",
+      "netflix.com",
+      "rtve.es",
+      "atresplayer.com",
+      "mitele.es",
+      "primevideo.com",
+      "disneyplus.com",
+      "movistarplus.es",
+      "max.com"
+    ],
+    "news": [
+      "marca.com",
+      "elmundo.es",
+      "as.com",
+      "elpais.com",
+      "okdiario.com",
+      "mundodeportivo.com",
+      "eldiario.es",
+      "20minutos.es",
+      "elconfidencial.com",
+      "abc.es"
+    ],
+    "shopping": [
+      "amazon.es",
+      "aliexpress.com",
+      "temu.com",
+      "elcorteingles.es",
+      "wallapop.com",
+      "mediamarkt.es",
+      "pccomponentes.com",
+      "shein.com",
+      "carrefour.es",
+      "zara.com"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "poki.com",
+      "chess.com",
+      "minijuegos.com",
+      "epicgames.com",
+      "crazygames.com",
+      "3djuegos.com",
+      "vandal.net"
+    ]
+  },
+  "MX": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "x.com",
+      "tiktok.com",
+      "pinterest.com",
+      "reddit.com",
+      "threads.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "twitch.tv",
+      "disneyplus.com",
+      "primevideo.com",
+      "max.com",
+      "vix.com",
+      "kick.com"
+    ],
+    "news": [
+      "infobae.com",
+      "milenio.com",
+      "eluniversal.com.mx",
+      "elfinanciero.com.mx",
+      "excelsior.com.mx",
+      "jornada.com.mx",
+      "tvazteca.com",
+      "nmas.com.mx",
+      "proceso.com.mx"
+    ],
+    "shopping": [
+      "mercadolibre.com.mx",
+      "amazon.com.mx",
+      "temu.com",
+      "aliexpress.com",
+      "liverpool.com.mx",
+      "walmart.com.mx",
+      "shein.com",
+      "coppel.com",
+      "elektra.com.mx",
+      "promodescuentos.com"
+    ],
+    "games": [
+      "roblox.com",
+      "xbox.com",
+      "chess.com",
+      "poki.com",
+      "steampowered.com",
+      "epicgames.com",
+      "crazygames.com",
+      "friv.com"
+    ]
+  },
+  "AR": {
+    "social": [
+      "instagram.com",
+      "facebook.com",
+      "x.com",
+      "tiktok.com",
+      "reddit.com",
+      "pinterest.com",
+      "threads.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "twitch.tv",
+      "kick.com",
+      "disneyplus.com",
+      "primevideo.com",
+      "max.com",
+      "flow.com.ar"
+    ],
+    "news": [
+      "infobae.com",
+      "lanacion.com.ar",
+      "clarin.com",
+      "tn.com.ar",
+      "pagina12.com.ar",
+      "perfil.com",
+      "ambito.com",
+      "minutouno.com",
+      "ole.com.ar",
+      "tycsports.com"
+    ],
+    "shopping": [
+      "mercadolibre.com.ar",
+      "temu.com",
+      "aliexpress.com",
+      "shein.com",
+      "tiendamia.com",
+      "fravega.com",
+      "carrefour.com.ar",
+      "cetrogar.com.ar"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "poki.com",
+      "chess.com",
+      "epicgames.com",
+      "crazygames.com",
+      "friv.com"
+    ]
+  },
+  "CO": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "x.com",
+      "tiktok.com",
+      "pinterest.com",
+      "reddit.com",
+      "threads.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "netflix.com",
+      "disneyplus.com",
+      "twitch.tv",
+      "primevideo.com",
+      "max.com",
+      "kick.com",
+      "caracoltv.com",
+      "canalrcn.com"
+    ],
+    "news": [
+      "eltiempo.com",
+      "semana.com",
+      "elcolombiano.com",
+      "infobae.com",
+      "elespectador.com",
+      "pulzo.com",
+      "redmas.com.co",
+      "noticiascaracol.com",
+      "bluradio.com",
+      "lafm.com.co"
+    ],
+    "shopping": [
+      "mercadolibre.com.co",
+      "temu.com",
+      "amazon.com",
+      "aliexpress.com",
+      "falabella.com.co",
+      "exito.com",
+      "homecenter.com.co",
+      "alkosto.com",
+      "shein.com",
+      "ktronix.com"
+    ],
+    "games": [
+      "roblox.com",
+      "poki.com",
+      "chess.com",
+      "steampowered.com",
+      "epicgames.com",
+      "crazygames.com",
+      "friv.com"
+    ]
+  },
+  "FR": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "x.com",
+      "reddit.com",
+      "tiktok.com",
+      "pinterest.com",
+      "discord.com",
+      "threads.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "twitch.tv",
+      "netflix.com",
+      "canalplus.com",
+      "france.tv",
+      "tf1.fr",
+      "m6.fr",
+      "primevideo.com",
+      "disneyplus.com",
+      "crunchyroll.com"
+    ],
+    "news": [
+      "lefigaro.fr",
+      "franceinfo.fr",
+      "bfmtv.com",
+      "ouest-france.fr",
+      "lemonde.fr",
+      "lequipe.fr",
+      "actu.fr",
+      "ladepeche.fr",
+      "leparisien.fr",
+      "20minutes.fr"
+    ],
+    "shopping": [
+      "amazon.fr",
+      "leboncoin.fr",
+      "vinted.fr",
+      "aliexpress.com",
+      "temu.com",
+      "cdiscount.com",
+      "fnac.com",
+      "e.leclerc",
+      "boulanger.com",
+      "shein.com"
+    ],
+    "games": [
+      "jeuxvideo.com",
+      "roblox.com",
+      "chess.com",
+      "steampowered.com",
+      "poki.com",
+      "epicgames.com",
+      "crazygames.com",
+      "millenium.org"
+    ]
+  },
+  "DE": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "reddit.com",
+      "tiktok.com",
+      "x.com",
+      "pinterest.com",
+      "discord.com",
+      "threads.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "twitch.tv",
+      "netflix.com",
+      "ardmediathek.de",
+      "zdf.de",
+      "joyn.de",
+      "rtlplus.com",
+      "primevideo.com",
+      "disneyplus.com"
+    ],
+    "news": [
+      "bild.de",
+      "n-tv.de",
+      "t-online.de",
+      "welt.de",
+      "tagesschau.de",
+      "spiegel.de",
+      "merkur.de",
+      "focus.de",
+      "zeit.de",
+      "faz.net"
+    ],
+    "shopping": [
+      "amazon.de",
+      "ebay.de",
+      "kleinanzeigen.de",
+      "idealo.de",
+      "otto.de",
+      "temu.com",
+      "zalando.de",
+      "mediamarkt.de",
+      "aliexpress.com",
+      "mydealz.de"
+    ],
+    "games": [
+      "steampowered.com",
+      "gamestar.de",
+      "chess.com",
+      "roblox.com",
+      "poki.com",
+      "epicgames.com",
+      "crazygames.com",
+      "spielaffe.de",
+      "gamepro.de"
+    ]
+  },
+  "RU": {
+    "social": [
+      "vk.ru",
+      "vk.com",
+      "dzen.ru",
+      "ok.ru",
+      "pikabu.ru",
+      "t.me",
+      "web.telegram.org",
+      "max.ru"
+    ],
+    "videos": [
+      "youtube.com",
+      "vkvideo.ru",
+      "rutube.ru",
+      "kinopoisk.ru",
+      "twitch.tv",
+      "ivi.ru",
+      "okko.tv",
+      "wink.ru",
+      "start.ru",
+      "kion.ru"
+    ],
+    "news": [
+      "rbc.ru",
+      "ria.ru",
+      "news.mail.ru",
+      "rambler.ru",
+      "lenta.ru",
+      "gazeta.ru",
+      "tass.ru",
+      "kommersant.ru",
+      "iz.ru",
+      "sportbox.ru"
+    ],
+    "shopping": [
+      "ozon.ru",
+      "avito.ru",
+      "wildberries.ru",
+      "market.yandex.ru",
+      "dns-shop.ru",
+      "megamarket.ru",
+      "aliexpress.ru",
+      "lamoda.ru",
+      "mvideo.ru",
+      "citilink.ru"
+    ],
+    "games": [
+      "steamcommunity.com",
+      "funpay.com",
+      "steampowered.com",
+      "playground.ru",
+      "stopgame.ru",
+      "lesta.ru",
+      "vkplay.ru",
+      "igromania.ru"
+    ]
+  },
+  "JP": {
+    "social": [
+      "x.com",
+      "instagram.com",
+      "line.me",
+      "ameblo.jp",
+      "facebook.com",
+      "note.com",
+      "pixiv.net",
+      "tiktok.com",
+      "bakusai.com",
+      "5ch.net"
+    ],
+    "videos": [
+      "youtube.com",
+      "nicovideo.jp",
+      "abema.tv",
+      "tver.jp",
+      "netflix.com",
+      "twitch.tv",
+      "video.unext.jp",
+      "hulu.jp",
+      "disneyplus.com"
+    ],
+    "news": [
+      "news.yahoo.co.jp",
+      "yahoo.co.jp",
+      "nhk.or.jp",
+      "livedoor.jp",
+      "itmedia.co.jp",
+      "nikkansports.com",
+      "asahi.com",
+      "yomiuri.co.jp",
+      "nikkei.com",
+      "mainichi.jp"
+    ],
+    "shopping": [
+      "amazon.co.jp",
+      "rakuten.co.jp",
+      "shopping.yahoo.co.jp",
+      "mercari.com",
+      "kakaku.com",
+      "auctions.yahoo.co.jp",
+      "zozo.jp",
+      "yodobashi.com",
+      "temu.com"
+    ],
+    "games": [
+      "gamewith.jp",
+      "game8.jp",
+      "steampowered.com",
+      "atwiki.jp",
+      "famitsu.com",
+      "4gamer.net",
+      "appmedia.jp",
+      "altema.jp"
+    ]
+  },
+  "CN": {
+    "social": [
+      "weibo.com",
+      "douyin.com",
+      "xiaohongshu.com",
+      "zhihu.com",
+      "tieba.baidu.com",
+      "douban.com",
+      "kuaishou.com",
+      "hupu.com"
+    ],
+    "videos": [
+      "bilibili.com",
+      "iqiyi.com",
+      "v.qq.com",
+      "youku.com",
+      "douyin.com",
+      "mgtv.com",
+      "ixigua.com",
+      "huya.com",
+      "douyu.com"
+    ],
+    "news": [
+      "qq.com",
+      "sina.com.cn",
+      "163.com",
+      "sohu.com",
+      "toutiao.com",
+      "ifeng.com",
+      "thepaper.cn",
+      "people.com.cn",
+      "xinhuanet.com",
+      "cctv.com"
+    ],
+    "shopping": [
+      "taobao.com",
+      "jd.com",
+      "tmall.com",
+      "pinduoduo.com",
+      "yangkeduo.com",
+      "1688.com",
+      "vip.com",
+      "suning.com",
+      "dangdang.com",
+      "smzdm.com"
+    ],
+    "games": [
+      "4399.com",
+      "7k7k.com",
+      "17173.com",
+      "gamersky.com",
+      "3dmgame.com",
+      "taptap.cn",
+      "nga.cn",
+      "steampowered.com"
+    ]
+  },
+  "SA": {
+    "social": [
+      "x.com",
+      "tiktok.com",
+      "instagram.com",
+      "snapchat.com",
+      "facebook.com",
+      "reddit.com",
+      "pinterest.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "shahid.mbc.net",
+      "netflix.com",
+      "twitch.tv",
+      "osnplus.com",
+      "primevideo.com",
+      "disneyplus.com",
+      "kick.com",
+      "tod.tv"
+    ],
+    "news": [
+      "al-marsd.com",
+      "alarabiya.net",
+      "sabq.org",
+      "aljazeera.net",
+      "okaz.com.sa",
+      "alriyadh.com",
+      "aawsat.com",
+      "almowaten.net",
+      "arabic.cnn.com"
+    ],
+    "shopping": [
+      "amazon.sa",
+      "noon.com",
+      "shein.com",
+      "trendyol.com",
+      "haraj.com.sa",
+      "temu.com",
+      "jarir.com",
+      "extra.com",
+      "aliexpress.com",
+      "namshi.com"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "epicgames.com",
+      "playstation.com",
+      "chess.com",
+      "poki.com",
+      "crazygames.com"
+    ]
+  },
+  "EG": {
+    "social": [
+      "facebook.com",
+      "instagram.com",
+      "x.com",
+      "tiktok.com",
+      "t.me",
+      "reddit.com",
+      "pinterest.com",
+      "discord.com"
+    ],
+    "videos": [
+      "youtube.com",
+      "shahid.mbc.net",
+      "netflix.com",
+      "twitch.tv",
+      "osnplus.com",
+      "primevideo.com",
+      "disneyplus.com",
+      "tod.tv",
+      "kick.com"
+    ],
+    "news": [
+      "youm7.com",
+      "masrawy.com",
+      "elbalad.news",
+      "almasryalyoum.com",
+      "alarabiya.net",
+      "ahram.org.eg",
+      "shorouknews.com",
+      "elwatannews.com",
+      "filgoal.com",
+      "yallakora.com"
+    ],
+    "shopping": [
+      "amazon.eg",
+      "noon.com",
+      "temu.com",
+      "jumia.com.eg",
+      "aliexpress.com",
+      "shein.com",
+      "dubizzle.com.eg",
+      "btech.com",
+      "2b.com.eg"
+    ],
+    "games": [
+      "roblox.com",
+      "steampowered.com",
+      "poki.com",
+      "chess.com",
+      "epicgames.com",
+      "playstation.com",
+      "crazygames.com"
+    ]
+  },
+  "_notes": "Primary source: Similarweb country top-50 rankings (October 2026) for all 16 countries, plus Similarweb Games category top-5 for BR, US, JP, RU, DE, FR, IN, MX and News/Ecommerce category top-5 for SA and EG. Remaining slots filled from well-established local market leaders (editorial knowledge), lower confidence for ordering beyond the top few. Adult, gambling/betting, fantasy-betting and piracy streaming domains were excluded. CN: Similarweb's China list is skewed by VPN traffic (shows google/youtube on top), so CN lists are based on known domestic leaders and are the least data-backed. Some entries are subdomains on purpose (g1.globo.com, globoplay.globo.com, news.yahoo.co.jp, shopping.yahoo.co.jp, tieba.baidu.com, v.qq.com, shahid.mbc.net) so blocking does not hit unrelated services on the parent domain. Rebrands to watch: hotstar.com -> jiohotstar.com (both listed), vk.com -> vk.ru (both listed), olx.com.eg -> dubizzle.com.eg. A domain can appear in multiple countries (global sites)."
+}
